@@ -22,11 +22,11 @@ against the T24 R07, R10, R12, R13 and R19 source corpora.
 
 ## jbcc is on PyPI
 
-[jbcc 0.10.0](https://pypi.org/project/jbcc/0.10.0/) is available on PyPI. It
+[jbcc 0.11.0](https://pypi.org/project/jbcc/0.11.0/) is available on PyPI. It
 translates every Temenos program, subroutine and function in the T24 R07,
 R10, R12 and R13 corpora to C99, and 39,669 of the 39,675 units of the
 componentised R19 corpus, with component calls checked against their
-declarations. Its runtime is checked against jBASE TAFC with 117 probe
+declarations. Its runtime is checked against jBASE TAFC with 125 probe
 programs, covering the language T24 uses most. Run this example from any directory with uv and
 a C99 compiler.
 
