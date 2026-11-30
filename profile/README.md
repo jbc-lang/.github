@@ -2,7 +2,7 @@
 
 An unofficial reference guide and an experimental compiler for jBC, the
 MultiValue BASIC dialect used in jBASE and Temenos T24. Its grammar has been tested
-against the T24 R07, R10, R13 and R19 source corpora.
+against the T24 R07, R10, R12, R13 and R19 source corpora.
 
 - **Read the guide** at [jbc-lang.org](https://jbc-lang.org/). The
   [jbc-language repository](https://github.com/jbc-lang/jbc-language) contains
@@ -22,11 +22,12 @@ against the T24 R07, R10, R13 and R19 source corpora.
 
 ## jbcc is on PyPI
 
-[jbcc 0.8.1](https://pypi.org/project/jbcc/0.8.1/) is available on PyPI. It
+[jbcc 0.10.0](https://pypi.org/project/jbcc/0.10.0/) is available on PyPI. It
 translates every Temenos program, subroutine and function in the T24 R07,
-R10 and R13 corpora to C99, and 39,669 of the 39,675 units of the
+R10, R12 and R13 corpora to C99, and 39,669 of the 39,675 units of the
 componentised R19 corpus, with component calls checked against their
-declarations. Run this example from any directory with uv and
+declarations. Its runtime is checked against jBASE TAFC with 117 probe
+programs, covering the language T24 uses most. Run this example from any directory with uv and
 a C99 compiler.
 
 ```sh
