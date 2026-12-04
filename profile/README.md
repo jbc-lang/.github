@@ -7,7 +7,8 @@ against the T24 R07, R10, R12, R13 and R19 source corpora.
 - **Read the guide** at [jbc-lang.org](https://jbc-lang.org/). The
   [jbc-language repository](https://github.com/jbc-lang/jbc-language) contains
   the guide’s source, grammar, and function catalogue.
-- **Run jBC in your browser** with the [jBC Playground](https://online.jbc-lang.org/).
+- **Run jBC in your browser** with the [jBC Playground](https://online.jbc-lang.org/),
+  which has terminal support for programs that position the cursor.
 - **Try the native compiler** with [jbcc](https://github.com/jbc-lang/jbcc), an
   MIT-licensed jBC-to-C compiler with runnable examples. Runtime support
   is still in progress.
